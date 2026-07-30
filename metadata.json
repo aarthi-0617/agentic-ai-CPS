@@ -1,0 +1,6 @@
+{
+  "name": "Career Planning Multi-Agent System",
+  "description": "An AI-powered multi-agent career planning system featuring Skill Auditor, Gap Analyst, Resume Optimizer, and Interview Coach agents.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
